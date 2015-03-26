@@ -11,8 +11,8 @@ However, the files described below are stable enough to have some explanations.
 
   * [jowe-alea.js](Jowe-Alea)
   * [jowe-core.js](Jowe-Core)
-  * [jowe-ui-2d-diam.js](FileJoweUIdiam.md)
-  * [jowe-ui-2d-hexa.js](FileJoweUIhexa.md)
-  * [jowe-ui-2d-pixel.js](FileJoweUIpixel.md)
+  * [jowe-ui-2d-diam.js](Jowe-UI-2d-diam)
+  * [jowe-ui-2d-hexa.js](Jowe-UI-2d-hexa)
+  * [jowe-ui-2d-pixel.js](Jowe-UI-2d-pixel)
   * jowe-ui.js
   * ...
