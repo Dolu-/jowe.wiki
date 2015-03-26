@@ -56,8 +56,8 @@ oMap.item =
 
 ## Notice ##
 
-For an online help on how to use the jowe-core.js file, follow that [link](http://jowe.ouebfrance.com/examples-jowe-core.html)
+For an online help on how to use the jowe-core.js file, follow that [link](http://jowe.dolu.fr/examples-jowe-core.html)
 
 ## Documentation ##
 
-[Online](http://jowe.ouebfrance.com/jsdoc/symbols/HeightMap.html) documentation for the HeightMap object provided by the jowe-core.js file.
+[Online](http://jowe.dolu.fr/jsdoc/symbols/HeightMap.html) documentation for the HeightMap object provided by the jowe-core.js file.
