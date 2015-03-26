@@ -5,14 +5,14 @@ jOWE creates random worlds - height maps - (from 4x4 to 2048x2048) and displays 
 It is done in javascript and works with the canvas tag.<br>
 You can navigate through the grid by dragging it and you can display a cursor that follow the mouse inside the grid.<br>
 <br>
-<img src='http://jowe.ouebfrance.com/screenshots/jOWE-07.png' />
+<img src='http://jowe.dolu.fr/screenshots/jOWE-07.png' />
 
 <i>(screenshot from the demo of jOWE v0.1r9 - A simple world with its minimap on the left...)</i>
 
 And the world is yours... You can combine several calls to the engine (as it is done in the demo) to make your world with all the geographical characteristics you need.<br>
 Below, you can see for the same world, from left to right, the relief, the fertility, the rainfall, the temperature and the population.<br>
 <br>
-<a href='http://jowe.ouebfrance.com/screenshots/jOWE-08-relief.png'><img src='http://jowe.ouebfrance.com/screenshots/jOWE-08-relief.png' alt='' height='88' width='154' /></a><a href='http://jowe.ouebfrance.com/screenshots/jOWE-08-fertility.png'><img src='http://jowe.ouebfrance.com/screenshots/jOWE-08-fertility.png' alt='' height='88' width='154' /></a><a href='http://jowe.ouebfrance.com/screenshots/jOWE-08-rainfall.png'><img src='http://jowe.ouebfrance.com/screenshots/jOWE-08-rainfall.png' alt='' height='88' width='154' /></a><a href='http://jowe.ouebfrance.com/screenshots/jOWE-08-temperature.png'><img src='http://jowe.ouebfrance.com/screenshots/jOWE-08-temperature.png' alt='' height='88' width='154' /></a><a href='http://jowe.ouebfrance.com/screenshots/jOWE-08-population.png'><img src='http://jowe.ouebfrance.com/screenshots/jOWE-08-population.png' alt='' height='88' width='154' /></a>
+<a href='http://jowe.dolu.fr/screenshots/jOWE-08-relief.png'><img src='http://jowe.dolu.fr/screenshots/jOWE-08-relief.png' alt='' height='88' width='154' /></a><a href='http://jowe.dolu.fr/screenshots/jOWE-08-fertility.png'><img src='http://jowe.dolu.fr/screenshots/jOWE-08-fertility.png' alt='' height='88' width='154' /></a><a href='http://jowe.dolu.fr/screenshots/jOWE-08-rainfall.png'><img src='http://jowe.dolu.fr/screenshots/jOWE-08-rainfall.png' alt='' height='88' width='154' /></a><a href='http://jowe.dolu.fr/screenshots/jOWE-08-temperature.png'><img src='http://jowe.dolu.fr/screenshots/jOWE-08-temperature.png' alt='' height='88' width='154' /></a><a href='http://jowe.dolu.fr/screenshots/jOWE-08-population.png'><img src='http://jowe.dolu.fr/screenshots/jOWE-08-population.png' alt='' height='88' width='154' /></a>
 
 <i>(click the image for full size)</i>
 
@@ -22,11 +22,11 @@ Below, you can see for the same world, from left to right, the relief, the ferti
 
 <b>Please, be advise that it is work in progress! Some buttons may not be functionnal, and you could encounter some strange behaviour.</b>
 
-Here it is, <a href='http://jowe.ouebfrance.com/jowe-demo.html'>http://jowe.ouebfrance.com/jowe-demo.html</a> (Firefox, Chrome, Opera, IE9 and every other "canvas compliant" browser).<br>
+Here it is, <a href='http://jowe.dolu.fr/jowe-demo.html'>http://jowe.dolu.fr/jowe-demo.html</a> (Firefox, Chrome, Opera, IE9 and every other "canvas compliant" browser).<br>
 <br>
 For IE users below version 9, you can try <a href='http://www.google.com/chromeframe'>ChromeFrame</a>, it's a free plug-in for Internet Explorer (from version 6 to 9) that let you have Chrome functionnalities inside Internet Explorer.<br>
 <br>
-At last, if you can't use it there is a specific demo, <a href='http://jowe.ouebfrance.com/jowe-demo-ie.html'>http://jowe.ouebfrance.com/jowe-demo-ie.html</a>, using <a href='http://code.google.com/p/explorercanvas/'>ExplorerCanvas</a>. It will work for very small maps, and unfortunately, after loading, moving will take too much time to be usable.<br>
+At last, if you can't use it there is a specific demo, <a href='http://jowe.dolu.fr/jowe-demo-ie.html'>http://jowe.dolu.fr/jowe-demo-ie.html</a>, using <a href='http://code.google.com/p/explorercanvas/'>ExplorerCanvas</a>. It will work for very small maps, and unfortunately, after loading, moving will take too much time to be usable.<br>
 <br>
 <hr />
 
@@ -44,9 +44,9 @@ This project looks good and you want to participate ? There's a lot of things to
 
 <h3>Image Galery</h3>
 
-<table><thead><th><a href='http://jowe.ouebfrance.com/screenshots/jOWE-01.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-01.png' alt='' height='80' width='120' /> </a></th><th><a href='http://jowe.ouebfrance.com/screenshots/jOWE-02.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-02.png' alt='' height='108' width='150' /> </a></th><th><a href='http://jowe.ouebfrance.com/screenshots/jOWE-03.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-03.png' alt='' height='108' width='120' /> </a></th><th><a href='http://jowe.ouebfrance.com/screenshots/jOWE-05.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-05.png' alt='' height='92' width='128' /> </a></th><th><a href='http://jowe.ouebfrance.com/screenshots/jOWE-04-300x300.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-04-300x300.png' alt='300x300 map' height='72' width='144' /> </a></th><th><a href='http://jowe.ouebfrance.com/screenshots/jOWE-06.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-06.png' alt='' height='77' width='110' /> </a></th></thead><tbody>
+<table><thead><th><a href='http://jowe.dolu.fr/screenshots/jOWE-01.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-01.png' alt='' height='80' width='120' /> </a></th><th><a href='http://jowe.dolu.fr/screenshots/jOWE-02.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-02.png' alt='' height='108' width='150' /> </a></th><th><a href='http://jowe.dolu.fr/screenshots/jOWE-03.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-03.png' alt='' height='108' width='120' /> </a></th><th><a href='http://jowe.dolu.fr/screenshots/jOWE-05.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-05.png' alt='' height='92' width='128' /> </a></th><th><a href='http://jowe.dolu.fr/screenshots/jOWE-04-300x300.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-04-300x300.png' alt='300x300 map' height='72' width='144' /> </a></th><th><a href='http://jowe.dolu.fr/screenshots/jOWE-06.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-06.png' alt='' height='77' width='110' /> </a></th></thead><tbody>
 <tr><td>first working jOWE<br />(22,2ko, 600x400)</td><td>screenshot from jOWE v0.1a<br />(24,2ko, 600x432)</td><td>screenshot from jOWE v0.1r6<br />(30ko, 600x540)</td><td>screenshot from jOWE v0.1r7<br />(28,8ko, 640x460)</td><td>300x300 world map<br />(617ko, 3600x1800)</td><td>screenshot from jOWE v0.1r8<br />(30,7ko, 660x462)</td></tr>
-<tr><td><a href='http://jowe.ouebfrance.com/screenshots/jOWE-09-hexagonal-tiles.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-09-hexagonal-tiles.png' alt='' height='60' width='116' /> </a></td><td><a href='http://jowe.ouebfrance.com/screenshots/jOWE-10-world-map.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-10-world-map.png' alt='' height='75' width='157' /> </a></td><td><a href='http://jowe.ouebfrance.com/screenshots/jOWE-11-world-map-help.png'> <img src='http://jowe.ouebfrance.com/screenshots/jOWE-11-world-map-help.png' alt='' height='65' width='123' /> </a></td></tr>
+<tr><td><a href='http://jowe.dolu.fr/screenshots/jOWE-09-hexagonal-tiles.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-09-hexagonal-tiles.png' alt='' height='60' width='116' /> </a></td><td><a href='http://jowe.dolu.fr/screenshots/jOWE-10-world-map.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-10-world-map.png' alt='' height='75' width='157' /> </a></td><td><a href='http://jowe.dolu.fr/screenshots/jOWE-11-world-map-help.png'> <img src='http://jowe.dolu.fr/screenshots/jOWE-11-world-map-help.png' alt='' height='65' width='123' /> </a></td></tr>
 <tr><td>first try having hexagonal tiles<br />(35,6ko, 580x300)</td><td>New World map generator<br />(42,3ko, 628x298)</td><td>Help for the enhanced World map generator<br />(270ko, 1230x651)</td></tr></tbody></table>
 
 Click on the image for full size<br>
